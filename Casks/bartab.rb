@@ -2,8 +2,7 @@ cask "bartab" do
   version "1.0"
   sha256 "2c44112c8934cc8889d02f76d4929c0bbebcef360be2ca63d049279b9199dff3"
 
-  url "https://github.com/m4ttyj/BarTab/releases/download/v#{version}/BarTab-#{version}.zip",
-      verified: "github.com/m4ttyj/BarTab/"
+  url "https://github.com/m4ttyj/BarTab/releases/download/v#{version}/BarTab-#{version}.zip"
   name "BarTab"
   desc "Native interface for managing Homebrew packages"
   homepage "https://github.com/m4ttyj/BarTab"
@@ -13,7 +12,7 @@ cask "bartab" do
     strategy :github_latest
   end
 
-  depends_on macos: ">= :sonoma"
+  depends_on macos: :sonoma
 
   app "BarTab.app"
 
