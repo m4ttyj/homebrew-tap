@@ -1,6 +1,6 @@
 cask "bartab" do
-  version "1.4"
-  sha256 "651c66f044fc40c67d870e023b18c516e76dd1ccfc5741ea188b41972d1ebda9"
+  version "1.5"
+  sha256 "b309cb728cbb6d3a60c978c306f50d0fda1f816038c4d6fb7737f3c73d2549d7"
 
   url "https://github.com/m4ttyj/BarTab/releases/download/v#{version}/BarTab-#{version}.zip"
   name "BarTab"
